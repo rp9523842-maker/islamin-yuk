@@ -438,7 +438,7 @@ class _AiIslamPageState extends State<AiIslamPage> {
 
     try {
       final res = await http.post(
-        Uri.parse('https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'),
+        Uri.parse('https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent'),
 headers: {'Content-Type': 'application/json', 'X-goog-api-key': _apiKey},
         body: jsonEncode({
           'contents': [{'parts': [{'text': 'Kamu adalah asisten Islami yang ramah, sopan, dan berhati-hati sesuai Al-Quran dan Sunnah (gunakan bahasa Indonesia yang mudah dipahami). Jawab pertanyaan berikut: $q'}]}],
