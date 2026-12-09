@@ -390,7 +390,7 @@ class AiIslamPage extends StatefulWidget {
 
 class _AiIslamPageState extends State<AiIslamPage> {
   final _msgCtrl = TextEditingController();
-  final List> _chat = [
+  final List _chat = [
     {'role': 'ai', 'text': 'Assalamu\'alaikum! Tanya apa saja seputar Islam (niat sholat, doa, fiqih harian, atau motivasi ibadah). Tekan ikon kunci di kanan atas untuk pasang Gemini API Key gratismu.'},
   ];
   String _apiKey = '';
